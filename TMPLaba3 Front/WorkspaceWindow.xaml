@@ -1,0 +1,57 @@
+﻿<Window x:Class="TMPLaba3_Front.WorkspaceWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TMPLaba3_Front"
+        mc:Ignorable="d"
+        Title="WorkspaceWindow" 
+        Height="450" 
+        Width="800"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Menu x:Name="MainMenu" 
+              Grid.Row="0"
+              Foreground="Black" 
+              FontSize="13"
+              FontFamily="Segoe UI"
+              Height="30">
+
+            <MenuItem x:Name="РазноеMenu" Header="Разное">
+                <MenuItem x:Name="OthersMenu" Header="Others" />
+            </MenuItem>
+
+            <MenuItem x:Name="СотрудникиMenu" Header="Сотрудники">
+                <MenuItem x:Name="StuffMenu" Header="Stuff" />
+            </MenuItem>
+
+            <MenuItem x:Name="ПриказыMenu" Header="Приказы">
+                <MenuItem x:Name="OrdersMenu" Header="Orders" />
+            </MenuItem>
+
+            <MenuItem x:Name="ДокументыMenu" Header="Документы">
+                <MenuItem x:Name="DocsMenu" Header="Docs" />
+            </MenuItem>
+
+            <MenuItem x:Name="СправочникиMenu" Header="Справочники">
+                <MenuItem x:Name="DepartsMenu" Header="Отделы" />
+                <MenuItem x:Name="TownsMenu" Header="Города" />
+                <MenuItem x:Name="PostsMenu" Header="Должности" />
+            </MenuItem>
+
+            <MenuItem x:Name="ОкноMenu" Header="Окно">
+            </MenuItem>
+
+            <MenuItem x:Name="СправкаMenu" Header="Справка">
+                <MenuItem x:Name="ContentMenu" Header="Оглавление" />
+                <MenuItem x:Name="AboutMenu" Header="О программе" />
+            </MenuItem>
+        </Menu>
+    </Grid>
+</Window>

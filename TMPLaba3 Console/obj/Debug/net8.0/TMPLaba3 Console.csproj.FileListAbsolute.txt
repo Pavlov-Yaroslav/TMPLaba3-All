@@ -1,0 +1,20 @@
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Console.exe
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Console.deps.json
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Console.runtimeconfig.json
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Console.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Console.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.AssemblyInfoInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.AssemblyInfo.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\refint\TMPLaba3 Console.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.genruntimeconfig.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\ref\TMPLaba3 Console.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3 Console.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Menu LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Users LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Menu LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\bin\Debug\net8.0\TMPLaba3 Users LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Console\obj\Debug\net8.0\TMPLaba3.65CE93A8.Up2Date

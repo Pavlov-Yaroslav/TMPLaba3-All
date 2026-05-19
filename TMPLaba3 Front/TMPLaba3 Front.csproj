@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>TMPLaba3_Front</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="TMPLaba3 Menu LIb">
+      <HintPath>..\TMPLaba3 Menu LIb\bin\Debug\net8.0\TMPLaba3 Menu LIb.dll</HintPath>
+    </Reference>
+    <Reference Include="TMPLaba3 Users LIb">
+      <HintPath>..\TMPLaba3 Users LIb\bin\Debug\net8.0\TMPLaba3 Users LIb.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

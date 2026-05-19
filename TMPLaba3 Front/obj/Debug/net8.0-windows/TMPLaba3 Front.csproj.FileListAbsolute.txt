@@ -1,0 +1,56 @@
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.exe
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.deps.json
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.runtimeconfig.json
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front_MarkupCompile.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front_MarkupCompile.lref
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.g.resources
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.AssemblyInfoInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.AssemblyInfo.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\refint\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.genruntimeconfig.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\ref\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\WorkspaceWindow.g.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\WorkspaceWindow.baml
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Menu LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Users LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Menu LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Users LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3.95C82BFF.Up2Date
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.exe
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.deps.json
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.runtimeconfig.json
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Front.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Menu LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Users LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Menu LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\bin\Debug\net8.0-windows\TMPLaba3 Users LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\WorkspaceWindow.g.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front_MarkupCompile.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front_MarkupCompile.lref
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\WorkspaceWindow.baml
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.g.resources
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.AssemblyInfoInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.AssemblyInfo.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3.95C82BFF.Up2Date
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\refint\TMPLaba3 Front.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\TMPLaba3 Front.genruntimeconfig.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 All\TMPLaba3 Front\obj\Debug\net8.0-windows\ref\TMPLaba3 Front.dll

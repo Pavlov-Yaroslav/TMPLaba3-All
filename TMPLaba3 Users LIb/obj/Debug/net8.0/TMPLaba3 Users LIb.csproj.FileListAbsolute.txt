@@ -1,0 +1,11 @@
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\bin\Debug\net8.0\TMPLaba3 Users LIb.deps.json
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\bin\Debug\net8.0\TMPLaba3 Users LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\bin\Debug\net8.0\TMPLaba3 Users LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\TMPLaba3 Users LIb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\TMPLaba3 Users LIb.AssemblyInfoInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\TMPLaba3 Users LIb.AssemblyInfo.cs
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\TMPLaba3 Users LIb.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\TMPLaba3 Users LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\refint\TMPLaba3 Users LIb.dll
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\TMPLaba3 Users LIb.pdb
+C:\Users\Ярослав\source\repos\TMPLaba3 Users LIb\obj\Debug\net8.0\ref\TMPLaba3 Users LIb.dll
